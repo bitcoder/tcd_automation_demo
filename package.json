@@ -23,15 +23,13 @@
     "react-select": "^5.7.3"
   },
   "scripts": {
-		"test": "npx playwright test --project=chromium TCDDemo.spec.ts",
+    "test": "npx playwright test --project=chromium TCDDemo.spec.ts",
     "ptest": "npx playwright test --workers=4 TCDDemo.spec.ts",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "eject": "react-scripts eject",
-
-
-		 "start-server": "npm start",
-		  "ci": "start-server-and-test start-server http://localhost:3000 test"
+    "start-server": "npm start",
+    "ci": "start-server-and-test start-server http://localhost:3000 test"
   },
   "browserslist": {
     "production": [
