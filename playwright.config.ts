@@ -50,6 +50,9 @@ export default defineConfig({
 	
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
+    /* Target site; override with BASE_URL, e.g. BASE_URL=https://tcd-automation-demo.onrender.com */
+    baseURL: process.env.BASE_URL || 'http://127.0.0.1:3000',
+
     /* Maximum time each action such as `click()` can take. Defaults to 0 (no limit). */
     actionTimeout: 0,
 	

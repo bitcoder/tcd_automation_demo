@@ -28,7 +28,7 @@ for (const record of records) {
 
 	console.log(record.LoanAmount, record.InterestRate, record.TermLength, record.Age, record.Children);
 
-	await page.goto('http://127.0.0.1:3000');
+	await page.goto('/');
 	await expect(page.getByRole('heading', { name: 'Welcome to LCB (Low-Cost Bank): Loan & Mortgage Calculator' })).toBeVisible();
 
 	// Find Mortage is selected by default, skipping it..
