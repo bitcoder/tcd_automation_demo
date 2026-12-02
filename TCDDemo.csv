@@ -1,0 +1,6 @@
+Summary,InitialInvAmount,IntRate,PeriodicInv,Frequency,YearsInvested,FedTaxRate
+CalcIteration_1_Weekly,100,1.00%,$0.00,Weekly,1,0%
+CalcIteration_2_Bi-Weekly,5001,6.00%,$37.50,Bi-Weekly,25,24.50%
+CalcIteration_3_Monthly,15001,7.00%,$100.00,Monthly,3,50.10%
+CalcIteration_4_Annually,100000,3.00%,"$1,000.00",Annually,1,0%
+CalcIteration_5_Semi-Annually,5000,8.00%,"$10,000.00",Semi-Annually,1,50.10%
